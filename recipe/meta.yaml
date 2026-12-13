@@ -4,7 +4,7 @@
 
 package:
   name: r-beepr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 48961a2b3e12a6f85a5e8099da20a91adc04af0eac1d5cf82fabba6ed61e4afd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
 
   rpaths:
